@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <title>Listagem</title>
+    <meta charset="UTF-8">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+
+<body>
+
+     <!-- ===== NAVBAR (Menu principal do site) ===== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <!-- navbar-expand-lg = menu colapsa em telas pequenas -->
+        <div class="container">
+            <!-- container centraliza o conteúdo -->
+            <a class="navbar-brand" href="#">Loja Shoes</a>
+            <!-- Nome/logo da loja -->
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <!-- Botão que aparece no celular -->
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <!-- Lista de links do menu -->
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="cadastro.html">Cadastro</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="listagem.html">Listagem</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="dashboard.html">Dashboard</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="produtos.html">Produtos</a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5 text-center">
+
+        <h2>Lista de Sapatos</h2>
+
+        <!-- Tabela Bootstrap -->
+        <table class="table table-striped-columns table-bordered">
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Produto</th>
+
+                    <th>Preço</th>
+
+                    <th>Ação</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <!-- Registro 1 -->
+                <tr>
+
+                    <td>1</td>
+
+                    <td>Nike Air</td>
+
+                    <td>R$500</td>
+
+                    <td>
+
+                        <button class="btn btn-info btn-sm">
+                            Detalhes
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <!-- Registro 2 -->
+                <tr>
+
+                    <td>2</td>
+
+                    <td>Adidas Run</td>
+
+                    <td>R$420</td>
+
+                    <td>
+
+                        <button class="btn btn-danger btn-sm">
+                            Excluir
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <!-- Registro 3 -->
+                <tr>
+
+                    <td>3</td>
+
+                    <td>Puma Street</td>
+
+                    <td>R$390</td>
+
+                    <td>
+
+                        <button class="btn btn-info btn-sm">
+                            Detalhes
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <!-- Registro 4 -->
+                <tr>
+
+                    <td>4</td>
+
+                    <td>All Star</td>
+
+                    <td>R$280</td>
+
+                    <td>
+
+                        <button class="btn btn-danger btn-sm">
+                            Excluir
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <!-- Registro 5 -->
+                <tr>
+
+                    <td>5</td>
+
+                    <td>Vans Classic</td>
+
+                    <td>R$350</td>
+
+                    <td>
+
+                        <button class="btn btn-info btn-sm">
+                            Detalhes
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+
+</html>
